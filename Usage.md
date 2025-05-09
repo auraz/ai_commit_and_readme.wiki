@@ -130,3 +130,6 @@ The current implementation of `new_command` involves:
 - It includes additional commands represented by placeholder text (`lol!` and `sdsdsdds`) which might be for testing or demonstration purposes.
 
 Please ensure to review and update this section once the placeholder commands are replaced with actual functionality.
+```
+## 🛠️ Makefile Commands Overview
+NO CHANGES
