@@ -5,7 +5,7 @@ This project uses a Makefile to simplify common development tasks. Below are the
 ---
 
 ## 🛠️ Makefile Commands Overview
-(NO CHANGES)
+(NO CONTENT - INSTRUCTION EXAMPLE ONLY)
 
 ## 🚀 Common Workflows
 
@@ -47,3 +47,6 @@ make deploy-wiki
 - All commands assume you are in the project root directory.
 - For more advanced usage and automation, see the [FAQ](FAQ) and [Configuration](Configuration) pages.
 - If you encounter issues, check your environment variables and configuration.
+```
+## 🛠️ Makefile Commands Overview
+(NO CONTENT - INSTRUCTION EXAMPLE ONLY)
